@@ -1,0 +1,125 @@
+{
+  "91400 ORSAY": {
+    "price": "283,05 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/3439bcbe-0a87-11e8-89ed-005056940822/5a7885c988a19-Flemming extérieur.jpg",
+    "residenceName": "Orsay-Fleming",
+    "address": "91400 ORSAY",
+    "surface": "28,88 m²",
+    "type": "Individuel, Colocation",
+    "bed": "2 lits simples",
+    "amenities": "Pièce à vivre, WC, Douche, Evier + plaque, Frigo"
+  },
+  "25200 MONTBELIARD": {
+    "price": "354,5 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/69039725-7875-11e9-a02d-005056941f86/5cde7d4b72492-res pdj.jpg",
+    "residenceName": "Résidence Portes du Jura",
+    "address": "25200 MONTBELIARD",
+    "surface": "18 m²",
+    "type": "Individuel",
+    "bed": "1 lit simple",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "90000 BELFORT -": {
+    "price": "482,4 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/67b5e9a5-7875-11e9-a02d-005056941f86/5cde7b2987b1b-BRAUDEL.jpg",
+    "residenceName": "Residence Braudel",
+    "address": "90000 BELFORT -",
+    "surface": "47 m²",
+    "type": "Individuel, Couple",
+    "bed": "2 lits rapprochables",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "08140 BAZEILLES": {
+    "price": "275 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/70db76df-050d-11e8-89ed-005056940822/5a8fca7dbf412-Bazeilles-facade.jpg",
+    "residenceName": "BAZEILLES",
+    "address": "08140 BAZEILLES",
+    "surface": "21 m²",
+    "type": "Individuel",
+    "bed": "2 lits simples",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "80523 - 90016 BELFORT CEDEX": {
+    "price": "277 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/67cf537e-7875-11e9-a02d-005056941f86/5cde7b8077041-DUVILLARD.jpg",
+    "residenceName": "Residence Duvillard",
+    "address": "80523 - 90016 BELFORT CEDEX",
+    "surface": "9 m²",
+    "type": "Individuel",
+    "bed": "1 lit simple",
+    "amenities": "WC, Douche, Frigo"
+  },
+  "19100 BRIVE": {
+    "price": "363,6 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/daeffe72-0ce4-11e8-89ed-005056940822/5a86ea0350a8f-Brive Extérieur 2.jpg",
+    "residenceName": "Résidence de Brive",
+    "address": "19100 BRIVE",
+    "surface": "de 21 à 24 m²",
+    "type": "Individuel",
+    "bed": "1 lit simple",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "47000 AGEN": {
+    "price": "629,35 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/f8ed1110-fc8e-11e7-89ed-005056940822/62567c30c7382-Exterieur_2_la_cressonniere.jpg",
+    "residenceName": "CRESSONNIERE",
+    "address": "47000 AGEN",
+    "surface": "30 m²",
+    "type": "Individuel, Couple",
+    "bed": "2 lits rapprochables",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "20250 CORTE": {
+    "price": "427 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/51a6bcaf-1227-11e8-89ed-005056940822/5cb9e656a1694-PP2.jpg",
+    "residenceName": "Residence Pascal Paoli 2",
+    "address": "20250 CORTE",
+    "surface": "de 18 à 20 m²",
+    "type": "Individuel",
+    "bed": "1 lit simple",
+    "amenities": "WC, Douche, Evier + plaque, Frigo, Micro-onde, Balcon"
+  },
+  "08000 CHARLEVILLE MEZIERES": {
+    "price": "370 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/77718a7b-050d-11e8-89ed-005056940822/5a8fc97b6c556-MDE-facade.jpg",
+    "residenceName": "MAISON DES ETUDIANTS",
+    "address": "08000 CHARLEVILLE MEZIERES",
+    "surface": "18 m²",
+    "type": "Individuel",
+    "bed": "1 lit simple",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "08000 CHARLEVILLE-MEZIERES": {
+    "price": "370 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/75eacf40-050d-11e8-89ed-005056940822/5a8fc9b91e8d1-Graviere-facade.jpg",
+    "residenceName": "La GRAVIERE",
+    "address": "08000 CHARLEVILLE-MEZIERES",
+    "surface": "18 m²",
+    "type": "Individuel",
+    "bed": "1 lit simple",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "87069 LIMOGES Cédex": {
+    "price": "406,85 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/3f6302f6-0821-11e8-89ed-005056940822/5a86e7a264ff1-Ester exterieur.jpg",
+    "residenceName": "Résidence Ester",
+    "address": "87069 LIMOGES Cédex",
+    "surface": "de 0 à 18 m²",
+    "type": "Individuel",
+    "bed": "1 lit simple",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "30021 NIMES Cédex 1": {
+    "price": "de 178,88 à 531,61 €",
+    "imageUrl": "https://trouverunlogement.lescrous.fr/media/cache/resolve/preview/9011e44e-0056-11e8-89ed-005056940822/5a67658999432-_DSC0771.jpg",
+    "residenceName": "RESIDENCE TOUR MAGNE",
+    "address": "30021 NIMES Cédex 1",
+    "surface": "de 28 à 54 m²",
+    "type": "Couple, Individuel",
+    "bed": "2 lits rapprochables",
+    "amenities": "WC, Douche, Evier + plaque, Frigo"
+  },
+  "info": {
+    "count": 17
+  }
+}
